@@ -1,0 +1,467 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.login-page {
+  width: 91.178rem;
+  height: 50rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.login {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login .left {
+  position: relative;
+  width: 50rem;
+  height: 51.403rem;
+  border-top-left-radius: 21.25rem;
+  border-bottom-right-radius: 21.25rem;
+  overflow: hidden;
+}
+
+.login .left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+  border-top-left-radius: 21.25rem;
+  border-bottom-right-radius: 21.25rem;
+}
+
+.login .left::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000b2;
+  border-top-left-radius: 21.25rem;
+  border-bottom-right-radius: 21.25rem;
+}
+.login .left .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ffffff;
+  z-index: 2; 
+}
+.login .left .text h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 3.375rem;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #ffffff;
+  margin-bottom: 0.625rem;
+}
+
+.login .left .text p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-style: medium;
+  font-size: 1.5rem;
+  line-height: 100%;
+  letter-spacing: 0;
+  text-align: center;
+  color: #ffffff;
+}
+.gooface {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.gooface p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-align: center;
+  color: #000000;
+}
+
+.gooface .google,
+.gooface .facebook {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.875rem;
+  width: 14.65rem;
+  height: 4rem;
+  border-radius: 0.625rem;
+  border: 0.125rem solid #00354b;
+  padding: 1.25rem;
+  background: #ffffff;
+  opacity: 1;
+}
+
+.gooface img {
+  width: 1.636rem;
+  height: 1.636rem;
+  opacity: 1;
+}
+
+.signin-email {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 1.875rem;
+}
+
+.signin-email hr {
+  width: 8.9375rem;
+  border: 0.0625rem solid #000000;
+}
+
+.signin-email p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.username,
+.password {
+  position: relative;
+  width: 30.55rem;
+  margin: 0 auto;
+  margin-top: 1.875rem;
+}
+
+.username,
+.password {
+  position: relative;
+  width: 30.55rem;
+  margin: 0 auto;
+  margin-top: 1.875rem;
+}
+
+.username i:first-child,
+.password i:first-child {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: #000000a6;
+  pointer-events: none;
+}
+
+.password i:last-child {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: #000000a6;
+  cursor: pointer;
+}
+
+.username input,
+.password input {
+  width: 100%;
+  height: 4.5rem;
+  border-radius: 0.625rem;
+  border: none;
+  outline: none;
+  background: #d9d9d9;
+  padding-left: 3.5rem;
+  padding-right: 3.5rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  color: #000000;
+  display: flex;
+  align-items: center;
+}
+
+.username input::placeholder,
+.password input::placeholder {
+  color: #000000a6;
+}
+
+.forgot-pass {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1;
+  text-align: end;
+  text-decoration: underline;
+  color: #00354b;
+  display: block;
+  margin-top: 0.625rem;
+}
+
+.btn-login {
+  width: 30.55rem;
+  height: 4.5rem; 
+  border-radius: 0.625rem;
+  padding: 1.25rem;
+  background: #00354b;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  text-align: center;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  margin-top: 1.25rem;
+}
+
+.no-account {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: underline;
+  color: #000000;
+  text-align: center;
+  margin-top: 1.25rem;
+}
+
+.no-account a{
+  color: #00354B;
+  
+}
+
+@media (max-width: 1440px) {
+  .login-page {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    padding: 2rem 0;
+  }
+
+  .login {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+  }
+
+  .login .left {
+    width: 40rem;
+    height: 40rem;
+    border-top-left-radius: 10rem;
+    border-bottom-right-radius: 10rem;
+  }
+
+  .login .left img,
+  .login .left::after {
+    border-top-left-radius: 10rem;
+    border-bottom-right-radius: 10rem;
+  }
+
+  .login .left .text h3 {
+    font-size: 2.875rem;
+  }
+
+  .login .left .text p {
+    font-size: 1.25rem;
+  }
+
+  .username,
+  .password,
+  .btn-login {
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 1024px) {
+  .login {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .login .left {
+    width: 80%;
+    height: 32rem;
+    border-radius: 4rem;
+  }
+
+  .login .left img,
+  .login .left::after {
+    border-radius: 4rem;
+  }
+
+  .login .left .text h3 {
+    font-size: 2.5rem;
+  }
+
+  .login .left .text p {
+    font-size: 1.125rem;
+  }
+
+  .gooface {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .gooface .google,
+  .gooface .facebook {
+    width: 70%;
+    height: 3.5rem;
+  }
+
+  .username,
+  .password,
+  .btn-login {
+    width: 70%;
+  }
+  .forgot-pass{
+    margin-top: 1rem;
+    width: 85%;
+  }
+  .no-account{
+    width: 85%;
+  }
+}
+
+@media (max-width: 768px) {
+  .login-page {
+    padding: 1.5rem 0;
+  }
+
+  .login .left {
+    width: 90%;
+    height: 25rem;
+    border-radius: 3rem;
+  }
+
+  .login .left img,
+  .login .left::after {
+    border-radius: 3rem;
+  }
+
+  .login .left .text h3 {
+    font-size: 2rem;
+  }
+
+  .login .left .text p {
+    font-size: 1rem;
+  }
+
+  .gooface .google,
+  .gooface .facebook {
+    width: 80%;
+  }
+
+  .signin-email hr {
+    width: 6rem;
+  }
+
+  .username,
+  .password,
+  .btn-login {
+    width: 85%;
+  }
+
+  .btn-login {
+    font-size: 1.125rem;
+  }
+  .forgot-pass{
+    width: 93%;
+  }
+
+  .no-account {
+  text-align: right;
+  width: 80%;
+  margin: 1rem auto;
+  font-size: 0.9rem;
+}
+}
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 1rem 0;
+  }
+
+  .login .left {
+    width: 95%;
+    height: 18rem;
+    border-radius: 2rem;
+  }
+
+  .login .left img,
+  .login .left::after {
+    border-radius: 2rem;
+  }
+
+  .login .left .text h3 {
+    font-size: 1.75rem;
+  }
+
+  .login .left .text p {
+    font-size: 0.9rem;
+  }
+
+  .gooface {
+    gap: 0.75rem;
+  }
+
+  .gooface .google,
+  .gooface .facebook {
+    width: 90%;
+    height: 3rem;
+  }
+
+  .gooface p {
+    font-size: 1rem;
+  }
+
+  .username,
+  .password,
+  .btn-login {
+    width: 90%;
+  }
+
+  .username input,
+  .password input {
+    height: 3.5rem;
+    font-size: 1rem;
+  }
+
+  .password i,
+  .username i {
+    font-size: 1.25rem;
+  }
+  
+
+  .btn-login {
+    font-size: 1rem;
+    height: 3.5rem;
+  }
+.forgot-pass{
+  text-align: right;
+  width: 90%;
+  margin-top: 1.4rem;
+  margin-left: 1rem;
+  font-size: 0.9rem;
+
+
+}
+ .no-account {
+  text-align: right;
+  width: 90%;
+  margin: 1rem auto;
+  font-size: 0.9rem;
+}
+
+}

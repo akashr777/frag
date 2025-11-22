@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.about{
+    display: flex;
+    gap: 3rem;
+    padding: 2rem;
+}
+
+.left h3{
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 3rem;
+    line-height: 1;
+    margin-bottom: 1.25rem;
+}
+
+.left span{
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 1.125rem;
+    line-height: 1.4;
+    color: #000000CC;
+    display: inline-block;
+    margin-top: 2.5rem;
+}
+
+.about .left p{
+    width: 63.125rem;
+    height: auto;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 1.625rem;
+    line-height: 1.5;
+    color: #000000;
+    margin-top: 2.5rem;
+}
+
+.about .right .first{
+    width: 27.354rem;
+    height: 29.215rem;
+    border-radius: 8.75rem 0;
+    object-fit: cover;
+}
+
+.about .right .second{
+    width: 27.354rem;
+    height: 29.215rem;
+    border-radius: 0 8.75rem;
+    object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 1024px){
+    .about{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about .left p{
+        width: 100%;
+        font-size: 1.4rem;
+    }
+
+    .about .right .first,
+    .about .right .second{
+        width: 22rem;
+        height: 24rem;
+    }
+}
+
+@media (max-width: 768px){
+    .left h3{
+        font-size: 2.2rem;
+    }
+
+    .left span{
+        font-size: 1rem;
+    }
+
+    .about .left p{
+        font-size: 1.2rem;
+    }
+
+    .about .right .first,
+    .about .right .second{
+        width: 18rem;
+        height: 20rem;
+        border-radius: 6rem 0;
+    }
+}
+
+@media (max-width: 480px){
+    .about{
+        padding: 1rem;
+    }
+
+    .left h3{
+        font-size: 1.8rem;
+    }
+
+    .about .left p{
+        font-size: 1rem;
+    }
+
+    .about .right .first,
+    .about .right .second{
+        width: 14rem;
+        height: 15rem;
+        border-radius: 4rem 0;
+    }
+}

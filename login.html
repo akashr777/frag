@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/login.css" />
+  </head>
+  <body>
+    <section class="login-page">
+      <div class="login">
+        <div class="left">
+          <img src="assets/images/log-img.jpg" alt="Login Illustration" />
+          <div class="text">
+            <h3>Welcome Back</h3>
+            <p>Glad to see you again! Access your account to explore more</p>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="gooface">
+            <div class="google">
+              <img
+                src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+                alt="Google logo"
+              />
+              <p>Google</p>
+            </div>
+            <div class="facebook">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png"
+                alt="Facebook logo "
+                height="100px"
+                width="100px"
+              />
+              <p>Facebook</p>
+            </div>
+          </div>
+
+          <div class="signin-email">
+            <hr />
+            <p>Or sign in with email</p>
+            <hr />
+          </div>
+
+          <div class="username">
+            <i class="fa-regular fa-circle-user"></i>
+            <input type="text" placeholder="Enter your username" />
+          </div>
+
+          <div class="password">
+            <i class="fa-solid fa-lock left-icon" aria-hidden="true"></i>
+            <input
+              id="password"
+              type="password"
+              placeholder="Enter your password"
+            />
+            <i
+              class="fa-solid fa-eye-slash right-icon"
+              id="togglePassword"
+              aria-hidden="true"
+            ></i>
+          </div>
+
+          <div class="forgot-pass">
+            <p>Forgot Password?</p>
+          </div>
+
+         <a href="index.html"><button class="btn-login">Log In</button></a> 
+          <p class="no-account">
+            Don't have an account? <a href="registration.html">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
